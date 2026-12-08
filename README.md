@@ -29,6 +29,10 @@ Una sola capa oculta, entrenada con entropía cruzada binaria y Adam, con *early
 - la entrada incluye n-gramas de letras y el *esqueleto* de consonantes (`pendejo`, `pndjo`, `p*ndejo` → `pndj`);
 - en train se agregan copias con palabras disfrazadas al azar (vocales con `*`, sin vocales, final tapado).
 
+**Emojis:** los que casi siempre son insulto se cambian por su palabra (🤡 → *payaso*, 🖕 → *vete a la mierda*, 🐀 → *rata*); los demás se pasan a texto en español.
+
+**Frases de contraste (solo train):** groserías sin destinatario (*qué pinche tráfico*), jerga entre amigos y emojis amistosos como **no ofensivo**, contra la misma grosería dirigida a alguien (*eres un pinche idiota*) y emojis de insulto como **ofensivo**. Pesan 3x en la pérdida.
+
 ## Datos
 
 | Fuente | Ejemplos | Origen |
