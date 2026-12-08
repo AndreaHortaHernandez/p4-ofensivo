@@ -10,7 +10,7 @@ Abre cada notebook con su botón y dale **Entorno de ejecución → Ejecutar tod
 
 | Paso | Notebook | Tiempo |
 |---|---|---|
-| 1 | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AndreaHortaHernandez/p4-ofensivo/blob/main/01_dataset.ipynb) `01_dataset.ipynb`: arma el dataset de ~50,000 ejemplos | ~5 min |
+| 1 | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AndreaHortaHernandez/p4-ofensivo/blob/main/01_dataset.ipynb) `01_dataset.ipynb`: arma el dataset de ~100,000 ejemplos | ~5 min |
 | 2 | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AndreaHortaHernandez/p4-ofensivo/blob/main/02_entrenar.ipynb) `02_entrenar.ipynb`: entrena la red simple y la evalúa | unos minutos |
 | 3 | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AndreaHortaHernandez/p4-ofensivo/blob/main/03_demo.ipynb) `03_demo.ipynb`: demo para el profe, pide 5 frases y responde **ofensivo** o **no ofensivo** | segundos |
 
@@ -41,6 +41,9 @@ Una sola capa oculta, entrenada con entropía cruzada binaria y Adam, con *early
 | HOMO-MEX 2024 | 7,000 | Tweets reales de México (LGBTfobia) |
 | TextDetox (es) | ~3-4 mil | Toxicidad general; se quitan los textos de España |
 | DignityAI-Racismo-LATAM | ~2,800 | Sintético (racismo sutil de 5 países), solo en train |
+| Ciberacoso Colombia (FelipeGuerra) | ~4,800 | Comentarios reales de Colombia anotados por personas |
+| ToxiGen + TextDetox en español (malexandersalazar) | ~24,000 | Traducido: ofensa sin groserías (estereotipos) y menciones neutrales de grupos; solo en train |
+| HateCheck español | ~3,700 | Frases de prueba: citar o criticar el odio, negaciones, faltas de ortografía; solo en train |
 | `datos/semillas.csv` + plantillas | ~1,000 | Escritos a mano: jerga por país, menciones neutrales y ataques a grupos; solo en train |
 
 - **Test** solo con datos reales anotados por personas.
