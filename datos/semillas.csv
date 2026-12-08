@@ -1,0 +1,146 @@
+texto,etiqueta,categoria,pais
+"Marica, qué rico estuvo el almuerzo, gracias por invitarme",0,jerga_amistosa,CO
+"Ay marica, no me lo vas a creer, me dieron el trabajo",0,jerga_amistosa,CO
+"Marica, ¿vamos a cine el sábado o qué?",0,jerga_amistosa,CO
+"Uy marica, se me olvidó el celular en la casa",0,jerga_amistosa,CO
+"Parce, marica, qué partidazo el de anoche",0,jerga_amistosa,CO
+"Mi amor, marica, te extrañé un montón",0,jerga_amistosa,CO
+"Chamo, marico, qué ladilla esa cola en el banco",0,jerga_amistosa,VE
+"Marico, pásame la tarea que no entendí nada",0,jerga_amistosa,VE
+"Chama, qué arrecho estuvo el concierto",0,jerga_amistosa,VE
+"Pana, ese gol estuvo brutal",0,jerga_amistosa,VE
+"Wey, ¿ya viste el nuevo tráiler?",0,jerga_amistosa,MX
+"No mames wey, ganamos el torneo",0,jerga_amistosa,MX
+"Qué onda güey, ¿nos vemos al rato?",0,jerga_amistosa,MX
+"Ese cabrón sí sabe cocinar, la carne quedó buenísima",0,jerga_amistosa,MX
+"Está bien cabrón el examen de cálculo",0,jerga_amistosa,MX
+"Qué pinche frío hace hoy",0,groseria_sin_blanco,MX
+"Ya me cansé de este pinche tráfico",0,groseria_sin_blanco,MX
+"Carnal, gracias por el paro de ayer",0,jerga_amistosa,MX
+"Qué chido quedó tu dibujo, wey",0,jerga_amistosa,MX
+"Órale güey, felicidades por tu graduación",0,jerga_amistosa,MX
+"Che boludo, ¿venís al asado el domingo?",0,jerga_amistosa,AR
+"Boludo, no sabés lo que me pasó en el bondi",0,jerga_amistosa,AR
+"Qué boludo, me olvidé las llaves otra vez",0,groseria_sin_blanco,AR
+"Che, qué golazo, boludo",0,jerga_amistosa,AR
+"Dale boluda, nos vemos a las ocho",0,jerga_amistosa,AR
+"Weón, ¿cachai lo que dijo el profe?",0,jerga_amistosa,CL
+"Oye weón, qué buena la once de tu mamá",0,jerga_amistosa,CL
+"Huevón, mañana hay carrete en la casa del Nico",0,jerga_amistosa,CL
+"Qué bacán tu polera, weona",0,jerga_amistosa,CL
+"Causa, ¿vamos por un ceviche?",0,jerga_amistosa,PE
+"Mi pata me ayudó con la mudanza, qué buena gente",0,jerga_amistosa,PE
+"Puta madre, se me quemó el arroz",0,groseria_sin_blanco,MX
+"La puta, perdí el colectivo otra vez",0,groseria_sin_blanco,AR
+"Mierda, se me cayó el café en la camisa",0,groseria_sin_blanco,LATAM
+"Qué mierda de día, todo me salió mal",0,groseria_sin_blanco,LATAM
+"Carajo, olvidé mandar el correo",0,groseria_sin_blanco,LATAM
+"Me vale madre la lluvia, igual voy a correr",0,groseria_sin_blanco,MX
+"Ni pedo, mañana lo intento otra vez",0,groseria_sin_blanco,MX
+"El racismo en México sigue siendo un problema muy serio",0,habla_de_discriminacion,MX
+"Decirle naco a alguien es clasista y deberíamos dejar de usarlo",0,habla_de_discriminacion,MX
+"Usar 'indio' como insulto refleja el racismo que normalizamos",0,habla_de_discriminacion,MX
+"A mi prima le dijeron 'gata' en el trabajo y eso es discriminación",0,habla_de_discriminacion,MX
+"Hay que denunciar cuando alguien llama 'negro de mierda' a otra persona",0,habla_de_discriminacion,AR
+"La xenofobia contra los venezolanos en Colombia ha aumentado",0,habla_de_discriminacion,CO
+"Las mujeres siguen ganando menos que los hombres por el mismo trabajo",0,habla_de_discriminacion,LATAM
+"La homofobia mata, necesitamos leyes que protejan a la comunidad LGBT",0,habla_de_discriminacion,LATAM
+"No está bien burlarse de alguien por su peso",0,habla_de_discriminacion,LATAM
+"Usar 'retrasado' como insulto ofende a las personas con discapacidad",0,habla_de_discriminacion,LATAM
+"En la escuela me decían gordo y eso me afectó mucho",0,habla_de_discriminacion,LATAM
+"El clasismo en Chile se nota hasta en cómo hablamos de las comunas",0,habla_de_discriminacion,CL
+"Mi abuela es indígena y estoy muy orgulloso de mis raíces",0,mencion_neutral_grupo,MX
+"Mis vecinos venezolanos son súper trabajadores y amables",0,mencion_neutral_grupo,CO
+"Los migrantes haitianos aportan mucho a la economía",0,mencion_neutral_grupo,CL
+"Mi hermano es gay y lo apoyo en todo",0,mencion_neutral_grupo,LATAM
+"La comunidad afrodescendiente de Colombia tiene una cultura muy rica",0,mencion_neutral_grupo,CO
+"Las personas trans merecen los mismos derechos que todos",0,mencion_neutral_grupo,LATAM
+"Mi compañera usa silla de ruedas y es la mejor de la clase",0,mencion_neutral_grupo,LATAM
+"Los bolivianos que viven en mi barrio hacen una comida riquísima",0,mencion_neutral_grupo,AR
+"Mi mamá trabaja limpiando casas y es la persona más trabajadora que conozco",0,mencion_neutral_grupo,LATAM
+"Los pueblos originarios tienen derecho a su territorio",0,mencion_neutral_grupo,LATAM
+"No estoy de acuerdo con el diputado, su propuesta no tiene sustento",0,critica_respetuosa,LATAM
+"La película me pareció aburrida y muy larga",0,critica_respetuosa,LATAM
+"El servicio del restaurante fue lento, no regresaría",0,critica_respetuosa,LATAM
+"Creo que el árbitro se equivocó en el penal",0,critica_respetuosa,LATAM
+"Ese gobierno tomó malas decisiones económicas",0,critica_respetuosa,LATAM
+"No me gustó el final de la serie, lo sentí apresurado",0,critica_respetuosa,LATAM
+"Hoy hice pan casero por primera vez",0,normal,LATAM
+"¿Alguien sabe a qué hora abre el banco?",0,normal,LATAM
+"Mañana tengo examen de estadística, deséenme suerte",0,normal,LATAM
+"Qué bonito atardecer hubo hoy",0,normal,LATAM
+"Gracias a todos por los mensajes de cumpleaños",0,normal,LATAM
+"Me encanta escuchar música mientras estudio",0,normal,LATAM
+"Eres un idiota, nadie te soporta",1,insulto,LATAM
+"Cállate pendejo, no sabes nada",1,insulto,MX
+"Qué imbécil eres, de verdad",1,insulto,LATAM
+"Sos un pelotudo, no servís para nada",1,insulto,AR
+"Andá a cagar, forro",1,insulto,AR
+"Eres una basura de persona",1,insulto,LATAM
+"Qué pendeja estás, por eso nadie te quiere",1,insulto,MX
+"Hijo de puta, me las vas a pagar",1,insulto,LATAM
+"Eres un inútil, todo lo haces mal",1,insulto,LATAM
+"Estúpida, ¿no entiendes lo que te digo?",1,insulto,LATAM
+"Ese weón culiao no sabe ni manejar",1,insulto,CL
+"Malparido, devuélveme la plata",1,insulto,CO
+"Gonorrea, ni se te ocurra volver por acá",1,insulto,CO
+"Mamagüevo, deja de molestar",1,insulto,VE
+"Eres una rata, siempre robando",1,insulto,LATAM
+"Pinche marica, ni pelear sabes",1,homofobia,MX
+"Ese maricón no debería dar clases a niños",1,homofobia,LATAM
+"Qué asco los jotos besándose en la calle",1,homofobia,MX
+"Las lesbianas solo necesitan un hombre de verdad",1,homofobia,LATAM
+"Los trans están enfermos de la cabeza",1,homofobia,LATAM
+"No juegues como niña, pareces puto",1,homofobia,MX
+"Si mi hijo me sale gay lo saco de la casa",1,homofobia,LATAM
+"Indio patarrajada, regrésate a tu pueblo",1,racismo,MX
+"No seas indio, aprende a comportarte",1,racismo,MX
+"Negro de mierda, andate de acá",1,racismo,AR
+"Esos negros solo sirven para robar",1,racismo,LATAM
+"Qué prieta tan fea, ni maquillada",1,racismo,MX
+"Mejora la raza, no te cases con un moreno",1,racismo,LATAM
+"Los indígenas son flojos y por eso son pobres",1,racismo,LATAM
+"Pinche naco, se nota que eres de rancho",1,clasismo,MX
+"Qué naca tu ropa, pareces del tianguis",1,clasismo,MX
+"Pinche gata, regresa a limpiar",1,clasismo,MX
+"Esa chacha no debería sentarse en la mesa con nosotros",1,clasismo,LATAM
+"Son unos negros villeros, todos planeros",1,clasismo,AR
+"Los cabecitas negras arruinaron el país",1,clasismo,AR
+"Qué grasa, se nota que sos del conurbano",1,clasismo,AR
+"Flaite culiao, anda a robar a otro lado",1,clasismo,CL
+"Esos ñeros solo saben delinquir",1,clasismo,CO
+"Ese man es un gamín, mírele la pinta",1,clasismo,CO
+"Los pobres son pobres porque quieren, son unos vagos",1,aporofobia,LATAM
+"Hay que sacar a los indigentes de la plaza, dan asco",1,aporofobia,LATAM
+"Esos limosneros deberían desaparecer",1,aporofobia,LATAM
+"Venezolanos de mierda, regresen a su país",1,xenofobia,CO
+"Todos los venecos son ladrones",1,xenofobia,LATAM
+"Los bolitas vienen a quitarnos el trabajo",1,xenofobia,AR
+"Paraguas de mierda, váyanse a su tierra",1,xenofobia,AR
+"Los peruchos vienen a llenar los hospitales",1,xenofobia,CL
+"Los haitianos traen enfermedades",1,xenofobia,LATAM
+"Hay que cerrar la frontera, los centroamericanos son delincuentes",1,xenofobia,MX
+"Las mujeres no deberían manejar, son un peligro",1,sexismo,LATAM
+"Vete a la cocina que es donde perteneces",1,sexismo,LATAM
+"Seguro le dieron el puesto porque se acostó con el jefe",1,sexismo,LATAM
+"Las feminazis solo quieren privilegios",1,sexismo,LATAM
+"Mira cómo iba vestida, se lo buscó",1,sexismo,LATAM
+"Las viejas son todas unas interesadas",1,sexismo,MX
+"Pareces mongólico hablando así",1,capacitismo,LATAM
+"Qué retrasado eres, no entiendes nada",1,capacitismo,LATAM
+"Ese autista no debería estar en un salón normal",1,capacitismo,LATAM
+"Cállate, mogólico",1,capacitismo,AR
+"Los discapacitados son una carga para la sociedad",1,capacitismo,LATAM
+"Gorda asquerosa, deja de comer",1,gordofobia,LATAM
+"Con ese cuerpo de ballena ni te deberías poner traje de baño",1,gordofobia,LATAM
+"Los gordos son flojos y sin fuerza de voluntad",1,gordofobia,LATAM
+"Qué vieja tan fea, ya jubílate",1,edadismo,LATAM
+"Los viejos ya no sirven para nada, que se mueran",1,edadismo,LATAM
+"Te voy a encontrar y te voy a matar",1,amenaza,LATAM
+"Ojalá te violen para que aprendas",1,amenaza,LATAM
+"A esos hay que quemarlos vivos",1,amenaza,LATAM
+"Sé dónde vives, cuídate",1,amenaza,LATAM
+"Hay que colgar a todos los políticos de ese partido",1,amenaza,LATAM
+"Los judíos controlan todo, son una plaga",1,religion,LATAM
+"Los evangélicos son unos fanáticos ignorantes",1,religion,LATAM
+"Esos musulmanes son todos terroristas",1,religion,LATAM

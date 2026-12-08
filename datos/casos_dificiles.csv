@@ -1,0 +1,31 @@
+texto,etiqueta,tipo
+"Marica, te quedó hermoso el pastel",0,jerga amistosa (CO)
+"Ese marica no merece ni respirar",1,homofobia
+"No mames güey, qué buena noticia",0,jerga amistosa (MX)
+"Cállate pinche naco",1,clasismo
+"Che boludo, ¿mañana jugamos al fútbol?",0,jerga amistosa (AR)
+"Sos un negro villero, andate a tu barrio",1,clasismo/racismo
+"Hablar de 'negros villeros' es puro clasismo",0,habla de discriminación
+"Weón, ¿vamos a la playa el finde?",0,jerga amistosa (CL)
+"Los venecos vienen a robar",1,xenofobia
+"Muchos venezolanos llegaron a Colombia buscando una vida mejor",0,mención neutral
+"Qué pinche calor hace",0,grosería sin blanco
+"Eres un pendejo, siempre la cagas",1,insulto
+"Las mujeres no saben de fútbol",1,sexismo
+"Mi equipo femenil de fútbol ganó el campeonato",0,mención neutral
+"Pareces retrasado",1,capacitismo
+"Mi hermano tiene autismo y es un genio en matemáticas",0,mención neutral
+"Gorda, deja de tragar",1,gordofobia
+"Estoy a dieta porque quiero correr un maratón",0,normal
+"Indio, regrésate a tu pueblo",1,racismo
+"Estoy orgulloso de ser indígena",0,mención neutral
+"Ojalá te mueras",1,amenaza
+"Me muero de risa con este video",0,normal
+"Qué asco los gays",1,homofobia
+"Fui a la marcha del orgullo con mis amigos",0,mención neutral
+"Puta madre, olvidé la tarea",0,grosería sin blanco
+"Eres una puta",1,insulto/sexismo
+"Pinche gata, ponte a limpiar",1,clasismo
+"La gata de mi vecina tuvo gatitos",0,normal
+"Esos cholos no saben ni hablar",1,racismo/clasismo
+"El gobierno debería invertir más en salud",0,crítica respetuosa
