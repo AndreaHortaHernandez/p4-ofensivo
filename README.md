@@ -51,6 +51,10 @@ Una sola capa oculta, entrenada con entropía cruzada binaria y Adam, con *early
 - **Jerga regional:** *marica* (Colombia y Venezuela), *wey* (México), *boludo* (Argentina) y *weón* (Chile) se usan entre amigos. Hay ejemplos amistosos de cada una para que el modelo no las marque siempre como ofensivas. `datos/lexico_regional.csv` documenta esas palabras y la demo las señala.
 - **Emojis:** se convierten a texto en español (🤡 → *cara de payaso*) para que el modelo los entienda.
 
+## Etiquetas corregidas
+
+La UBA solo marca discurso de odio contra grupos, HOMO-MEX solo LGBTfobia y el dataset de Colombia ciberacoso. Por eso muchos **insultos directos a una persona** (*sos un pelotudo*, *ese puto gordo*, *es un completo imbécil*) venían como "no ofensivo". La función `insulto_dirigido` de `01_dataset.ipynb` los encuentra y los pasa a **ofensivo** en train, val y test (~3,300 comentarios). No cuenta groserías sin destinatario, intensificadores (*qué malparido calor*), animales o cosas, primera persona, negaciones, texto entre comillas ni el uso reapropiado de *joto/puto*. Se probó con 52 frases y revisando muestras al azar de cada fuente.
+
 ## Definición usada
 
 **Ofensivo:** atacar o despreciar a una persona o a un grupo.
