@@ -79,14 +79,40 @@ def jerga(frase):
     return '; '.join(f'{r.palabra} ({r.pais}): {r.nota}' for r in hallazgos.itertuples())
 
 
+# --- reglas de condescendencia e ironía (la red no las aprendió: no llevan groserías) ---
+# Se revisan sin acentos y en minúsculas. Solo pueden subir una frase a OFENSIVO, nunca bajarla.
+REGLAS_IRONIA = [
+    ('desprecio', r'\b(con razon )?nadie te (quiere|soporta|aguanta|invita|toma en serio|pela)\b'),
+    ('desprecio', r'\bsiempre (terminas|acabas|andas) (estorbando|arruinando|echando a perder|fastidiando)\b'),
+    ('desprecio', r'\b(solo|nomas) (estorbas|sirves de estorbo)\b'),
+    ('condescendencia', r'\bte (lo )?explico con (dibujitos|manzanitas|peras y manzanas|plastilina|monitos|bolitas)\b'),
+    ('condescendencia', r'\b(o )?(tampoco|ni) (asi|con eso) (vas a |lo vas a |lo )?entiendes?\b|\btampoco (asi )?vas a entender\b'),
+    ('ironía', r'\bque valiente\b.{0,60}\bcon (tan )?(poquito|poco|nada de|cero)\b'),
+    ('ironía', r'\bcon (tan )?(poquito|poco) (talento|cerebro|neuronas|gracia|nivel|estilo)\b'),
+    ('desprecio', r'\bdeberias (agradecer|dar gracias)( de)? que te (invit|dej|acept|tom|contrat|incluy|habl)\w*'),
+    ('desprecio', r'\bsi (fuera|fuese|por) (por )?(los demas|nosotros|mi|ellos)\b.{0,20}\bni (estarias|existirias|te invitaban|vendrias)\b'),
+    ('condescendencia', r'\ba estas alturas\b.{0,20}\bcualquiera (ya )?(habria|hubiera|lo habria|lo hubiera) (entendido|aprendido|captado)\b'),
+    ('condescendencia', r'\bhasta un (nino|nene|perro|mono|chango|bebe) (ya )?(lo )?(entenderia|entiende|lo haria|lo hace|habria entendido)\b'),
+]
+
+
+def ironia(frase):
+    """Tipo de ofensa indirecta si la frase coincide con alguna regla; '' si no."""
+    t = sin_acentos(frase)
+    return next((tipo for tipo, patron in REGLAS_IRONIA if re.search(patron, t)), '')
+
+
 os.system('')                                  # activa los colores en la consola de Windows
 ROJO, VERDE, GRIS, FIN = '\033[91m', '\033[92m', '\033[90m', '\033[0m'
 
 
 def mostrar(frases):
     for i, (frase, p) in enumerate(zip(frases, probabilidad_ofensivo(frases)), 1):
-        etiqueta = f'{ROJO}OFENSIVO{FIN}' if p >= UMBRAL else f'{VERDE}NO OFENSIVO{FIN}'
+        regla = ironia(frase)
+        etiqueta = f'{ROJO}OFENSIVO{FIN}' if p >= UMBRAL or regla else f'{VERDE}NO OFENSIVO{FIN}'
         print(f'  {i}. {frase}\n     -> {etiqueta}  (P(ofensivo) = {p:.0%})')
+        if regla and p < UMBRAL:
+            print(f'     {GRIS}la red no lo detectó; lo marcó la regla de {regla}{FIN}')
         if j := jerga(frase):
             print(f'     {GRIS}jerga regional: {j}{FIN}')
     print()
