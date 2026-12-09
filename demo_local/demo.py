@@ -103,15 +103,17 @@ def main():
           f"test: accuracy {m['accuracy']:.1%}, F1 macro {m['f1_macro']:.3f}")
     print('=' * 70)
     while True:
-        print('\nEscribe 5 frases (Enter vacío en la primera para salir):')
+        n = input('\n¿Cuántas frases quieres analizar? (Enter o 0 para salir): ').strip()
+        if n in ('', '0'):
+            return
+        if not n.isdigit():
+            print('  Escribe un número entero, por ejemplo 3.')
+            continue
         frases = []
-        for i in range(1, 6):
-            f = input(f'  Frase {i}: ').strip()
-            if not f:
-                if i == 1:
-                    return
-                break
-            frases.append(f)
+        while len(frases) < int(n):
+            f = input(f'  Frase {len(frases) + 1}: ').strip()
+            if f:                                  # una frase vacía no cuenta: se vuelve a pedir
+                frases.append(f)
         print()
         mostrar(frases)
 

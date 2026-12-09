@@ -12,7 +12,7 @@ Abre cada notebook con su botón y dale **Entorno de ejecución → Ejecutar tod
 |---|---|---|
 | 1 | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AndreaHortaHernandez/p4-ofensivo/blob/main/01_dataset.ipynb) `01_dataset.ipynb`: arma el dataset de ~100,000 ejemplos | ~5 min |
 | 2 | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AndreaHortaHernandez/p4-ofensivo/blob/main/02_entrenar.ipynb) `02_entrenar.ipynb`: entrena la red simple y la evalúa | unos minutos |
-| 3 | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AndreaHortaHernandez/p4-ofensivo/blob/main/03_demo.ipynb) `03_demo.ipynb`: demo para el profe, pide 5 frases y responde **ofensivo** o **no ofensivo** | segundos |
+| 3 | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AndreaHortaHernandez/p4-ofensivo/blob/main/03_demo.ipynb) `03_demo.ipynb`: demo para el profe, pregunta cuántas frases analizar, las pide y responde **ofensivo** o **no ofensivo** | segundos |
 
 Ninguno necesita GPU.
 
