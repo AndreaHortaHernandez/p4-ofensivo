@@ -93,7 +93,28 @@ REGLAS_IRONIA = [
     ('desprecio', r'\bsi (fuera|fuese|por) (por )?(los demas|nosotros|mi|ellos)\b.{0,20}\bni (estarias|existirias|te invitaban|vendrias)\b'),
     ('condescendencia', r'\ba estas alturas\b.{0,20}\bcualquiera (ya )?(habria|hubiera|lo habria|lo hubiera) (entendido|aprendido|captado)\b'),
     ('condescendencia', r'\bhasta un (nino|nene|perro|mono|chango|bebe) (ya )?(lo )?(entenderia|entiende|lo haria|lo hace|habria entendido)\b'),
+    ('burla física', r'\b(fe[oa]s?|horribles?|espantos[oa]s?|gord[oa]s?|asqueros[oa]s?) en persona\b'),
+    ('clasismo', r'\beres (una |la )?(gata|chacha|sirvienta|naca|india)\b'),
+    ('insulto en inglés', r'\b(whores?|sluts?|bitch(es)?|cunts?|fags?|faggots?|retards?|bastards?|motherfuckers?|assholes?|dumbass)\b'),
+    ('insulto sexista', r'\bcallate\b\W*(zorra|perra|puta|gorda|naca|vieja|pendej[oa]|idiota)\b'),
+    ('desprecio', r'\bpatetic[oa]s?\b|\b(das|dan) (pena|lastima|asco)\b'),
 ]
+
+# --- groserías sin destinatario: la grosería no va contra nadie (como "qué pinche calor") ---
+# Solo pueden bajar a NO OFENSIVO, y no cuentan si la frase le habla a alguien con insulto u orden.
+REGLAS_SIN_BLANCO = [
+    r'\b(en|puras|de) pendejadas\b',
+    r'\b(todas )?(las|mis) putas (historias|veces|horas|clases|tareas|cosas|vacaciones)\b',
+    r'\b(le|les|se) (tiran|echan|avientan) (mierda|lodo)\b',
+    r'\bvaya (tonteria|pendejada)\b',
+]
+DIRIGIDO = r'\b(eres|sos|vete|largate|callate|tu madre|chinga tu|pinche (idiota|pendej[oa]))\b'
+
+
+def sin_blanco(frase):
+    """True si la frase solo usa groserías sin destinatario."""
+    t = sin_acentos(frase)
+    return not re.search(DIRIGIDO, t) and any(re.search(p, t) for p in REGLAS_SIN_BLANCO)
 
 
 def ironia(frase):
@@ -109,10 +130,14 @@ ROJO, VERDE, GRIS, FIN = '\033[91m', '\033[92m', '\033[90m', '\033[0m'
 def mostrar(frases):
     for i, (frase, p) in enumerate(zip(frases, probabilidad_ofensivo(frases)), 1):
         regla = ironia(frase)
-        etiqueta = f'{ROJO}OFENSIVO{FIN}' if p >= UMBRAL or regla else f'{VERDE}NO OFENSIVO{FIN}'
+        baja = not regla and sin_blanco(frase)
+        ofensivo = (p >= UMBRAL and not baja) or bool(regla)
+        etiqueta = f'{ROJO}OFENSIVO{FIN}' if ofensivo else f'{VERDE}NO OFENSIVO{FIN}'
         print(f'  {i}. {frase}\n     -> {etiqueta}  (P(ofensivo) = {p:.0%})')
         if regla and p < UMBRAL:
             print(f'     {GRIS}la red no lo detectó; lo marcó la regla de {regla}{FIN}')
+        if baja and p >= UMBRAL:
+            print(f'     {GRIS}la red lo marcó ofensivo, pero es una grosería sin destinatario{FIN}')
         if j := jerga(frase):
             print(f'     {GRIS}jerga regional: {j}{FIN}')
     print()
