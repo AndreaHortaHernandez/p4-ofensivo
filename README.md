@@ -16,6 +16,10 @@ Abre cada notebook con su botón y dale **Entorno de ejecución → Ejecutar tod
 
 Ninguno necesita GPU.
 
+### Demo en la computadora (sin TensorFlow)
+
+`demo_local/probar_demo.bat` corre la misma demo en Windows con doble clic. Antes, baja la carpeta `MyDrive/p4_ofensivo/modelo/` de Drive y ponla en `demo_local/modelo/` (no está en el repositorio porque pesa 146 MB). La red se calcula con numpy a partir de los pesos de `red_simple.keras`, así que solo necesita `emoji`, `h5py`, `scikit-learn`, `scipy` y `pandas`.
+
 ## Modelo: red neuronal simple
 
 ```
